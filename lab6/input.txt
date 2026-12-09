@@ -1,0 +1,11 @@
+<h1>Technology News</h1>
+
+<p>Artificial inteligence is growing rapidly.</p>
+
+<p>Google launched a new     product.</p>
+
+<p>Google launched a new product.</p>
+
+<p>Technolgy is changing the world.</p>
+
+Visit https://example.com for more details.
